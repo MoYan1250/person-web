@@ -381,8 +381,8 @@
       {
         "title": "[1] When Metrics Lie",
         "status": "Preprint",
-        "href": "https://doi.org/10.5281/zenodo.22799015",
-        "description": "S.-J. Lyu, \"When Metrics Lie: A Protocol for Uncovering Flawed Human-Likeness in Team Shooters,\" Zenodo, 2026, doi: 10.5281/zenodo.22799015.\n\nDISCERN tests the discriminant validity of team-shooter behavioral metrics with within-series pairing, a priori direction registration, and five self-checks. Applied to 11 metrics from 1,558 professional CS:GO demos, only 3 passed (one still mechanically confounded), 2 reversed direction, and perceptual asymmetry could not be measured because the visibility fields were unreliable.",
+        "href": "https://doi.org/10.5281/zenodo.24150709",
+        "description": "S.-J. Lyu, \"When Metrics Lie: A Protocol for Uncovering Flawed Human-Likeness in Team Shooters,\" Zenodo, Nov. 12, 2026, doi: 10.5281/zenodo.24150709.\n\nDISCERN tests the discriminant validity of team-shooter behavioral metrics with within-series pairing, a face-value directional prediction registered before any test, and five self-checks. Applied to eleven metrics over 1,558 professional demos (782 series), it retains four. Traded death rate and drop rate still separate tiers after the recurrence of teams across series is accounted for. Six show no separation at this design, whose minimum detectable effect is about r = 0.18. Trade kill rate is significant in the direction opposite its construct; the reversal survives every tier labeling and the team-aware analysis, and is traced to the opportunity structure of a denominator shared with the identically named public statistic. Where a line of sight certainly existed, the visibility field fires in only 39.5% of kills. The screen is on team standard, not on human-likeness; the link between the two is an assumption stated outright and left untested.",
         "tags": ["CS:GO", "Validity", "Agents"]
       },
       {
@@ -407,15 +407,10 @@
         "tags": ["RL", "Audit", "CS:GO"]
       },
       {
-        "title": "[5] When Metrics Lie (v3)",
-        "status": "Draft",
-        "description": "S.-J. Lyu, \"When Metrics Lie: A Protocol for Uncovering Flawed Human-Likeness in Team Shooters,\" unpublished manuscript, Oct. 2026.\n\nOctober 2026 v3 draft. Applied to 11 metrics over 1,558 professional demos, DISCERN retains 4: traded death rate and drop rate still separate tiers after team recurrence is accounted for; hit rate is mechanically tied to the ranking criterion; one directional visibility metric separates tiers at series level only under date-based labels. Six metrics show no separation detectable at this design. Trade kill rate is significant in the direction opposite its construct and shares its denominator with the identically named public metric. Where a line of sight certainly existed, the visibility field fires in only 39.5% of kills.",
-        "tags": ["CS:GO", "Validity", "Agents"]
-      },
-      {
-        "title": "[6] Grounded Command Channels",
-        "status": "Draft",
-        "description": "S.-J. Lyu, \"Grounded Command Channels: Situation-Compiled Grammars for LLM Commanders of Agent Teams,\" unpublished manuscript, Oct. 2026.\n\nCompiles, at each decision point, a grammar whose language is exactly the set of commands executable in the current state, and decodes a large language model commander under it, using a tactical vocabulary already validated on professional play. Across three open models and 2,000 professional situations, only this grammar issued no non-executable order; checking and retrying left 74.4–84.6% executable, at about twice the tail latency. In real-time Counter-Strike 2 the orders were still the most executable on arrival, but commanding through the custom executor lost to the built-in bots left alone.",
+        "title": "[5] What an Order Requires",
+        "status": "Under review",
+        "href": "https://doi.org/10.5281/zenodo.24372984",
+        "description": "S.-J. Lyu, \"What an Order Requires: Situation-Compiled Command Grammars for Language-Model Commanders in Real-Time Team Games,\" IEEE Transactions on Games, under review. Preprint: Zenodo, Nov. 19, 2026, doi: 10.5281/zenodo.24372984.\n\nWrites what each command requires of its recipient, an item, a place, the time left, and the side, together with obligations, in one table, and compiles that table at every decision into a grammar that constrains a language-model commander's decoding, over a Counter-Strike vocabulary already validated on professional play. Across three open models and 2,000 professional situations, only this grammar issued no non-executable order, at the latency of a static grammar; checking and retrying left 74.4–84.6% executable at about twice the tail latency. In a round engine fitted to professional play, a table that stated only what was possible failed non-inferiority on win rate. Two obligations, each found after the first results and retested on new rounds together with the cancellations and state lines they brought, restored it, including for a static grammar that shares them. In 480 pre-registered real-time Counter-Strike 2 rounds, the compiled grammar issued no impossible order and wasted 4.0% of its decisions against 22.9%, and a decision that was not wasted arrived 2.1 s sooner; commanded teams still won less often than the built-in bots left alone. Parsers rarely recovered urgency from teammates' speech, and movement commands could not be mined from silent professional play. Everything ran on consumer hardware.",
         "tags": ["LLM", "CS2", "Constrained decoding"]
       }
     ],

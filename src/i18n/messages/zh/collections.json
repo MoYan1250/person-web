@@ -381,8 +381,8 @@
       {
         "title": "[1] When Metrics Lie",
         "status": "預印本",
-        "href": "https://doi.org/10.5281/zenodo.22799015",
-        "description": "S.-J. Lyu, \"When Metrics Lie: A Protocol for Uncovering Flawed Human-Likeness in Team Shooters,\" Zenodo, 2026, doi: 10.5281/zenodo.22799015.\n\nDISCERN 以系列內配對、事前方向登錄與五項自檢，檢驗團隊射擊遊戲行為指標的判別效度。套用於 1,558 份《CS:GO》職業 demo 的 11 個指標後，僅 3 個通過（其中 1 個仍有機械混淆）、2 個方向反轉，且知覺不對稱因可見性欄位不可靠而無法測量。",
+        "href": "https://doi.org/10.5281/zenodo.24150709",
+        "description": "S.-J. Lyu, \"When Metrics Lie: A Protocol for Uncovering Flawed Human-Likeness in Team Shooters,\" Zenodo, Nov. 12, 2026, doi: 10.5281/zenodo.24150709.\n\nDISCERN 以系列內配對、事前登錄的方向預測與五項自檢，檢驗團隊射擊遊戲行為指標的判別效度。套用於 1,558 份職業 demo（782 個系列）的 11 個指標後保留 4 個。被換頭率與丟槍率在計入隊伍跨系列重複後仍能分開段位。六個指標在此設計下測不到差異，最小可偵測效應約為 r = 0.18。換人頭率的顯著方向與構念相反；這項反轉在每一種段位標法與計入隊伍的分析裡都還在，並追溯到它與公開統計站同名指標共用的分母機會結構。在確實存在視線的擊殺中，可見性欄位只在 39.5% 的情況觸發。篩的是隊伍水準，不是像不像人；兩者之間的連結是寫明的假設，沒有拿來檢驗。",
         "tags": ["CS:GO", "Validity", "Agents"]
       },
       {
@@ -407,15 +407,10 @@
         "tags": ["RL", "Audit", "CS:GO"]
       },
       {
-        "title": "[5] When Metrics Lie (v3)",
-        "status": "草稿",
-        "description": "S.-J. Lyu, \"When Metrics Lie: A Protocol for Uncovering Flawed Human-Likeness in Team Shooters,\" unpublished manuscript, Oct. 2026.\n\n2026 年 10 月 v3 草稿。DISCERN 套用在 1,558 份職業 demo 的 11 個指標上，保留 4 個：被換頭率與丟槍率在計入隊伍重複後仍能分開段位；命中率與排名標準機械相關；另一個方向性可見指標只在日期標籤下、於系列層級分開段位。六個指標在此設計下測不到差異。換人頭率的顯著方向與構念相反，且與公開統計站的同名指標共享分母。在確實存在視線的擊殺中，可見性欄位只在 39.5% 的情況觸發。",
-        "tags": ["CS:GO", "Validity", "Agents"]
-      },
-      {
-        "title": "[6] Grounded Command Channels",
-        "status": "草稿",
-        "description": "S.-J. Lyu, \"Grounded Command Channels: Situation-Compiled Grammars for LLM Commanders of Agent Teams,\" unpublished manuscript, Oct. 2026.\n\n讓大型語言模型指揮遊戲代理時，於每個決策點編譯一份文法，使輸出恰好是當下可執行的指令，並套用已先以職業比賽驗證的戰術詞彙。在三種開放模型與 2,000 個職業情境中，只有這種文法沒有發出不可執行的指令；檢查後重試仍有 74.4–84.6% 可執行，尾延遲約為兩倍。即時《Counter-Strike 2》裡，指令抵達時仍最可執行，但透過自建執行器指揮時，勝率不如放著內建機器人。",
+        "title": "[5] What an Order Requires",
+        "status": "審查中",
+        "href": "https://doi.org/10.5281/zenodo.24372984",
+        "description": "S.-J. Lyu, \"What an Order Requires: Situation-Compiled Command Grammars for Language-Model Commanders in Real-Time Team Games,\" IEEE Transactions on Games, under review. Preprint: Zenodo, Nov. 19, 2026, doi: 10.5281/zenodo.24372984.\n\n把每則指令對收令者、物品、地點、剩餘時間與陣營的要求，連同義務，寫進同一張表，並在每個決策點編成文法，約束語言模型指揮官的解碼；詞彙沿用已在職業比賽驗證過的《Counter-Strike》指令。三種開放模型、2,000 個職業情境裡，只有這份文法沒有發出不可執行的指令，延遲與靜態文法相當；檢查後重試仍有 74.4–84.6% 可執行，尾延遲約為兩倍。在對齊職業比賽的回合引擎裡，只寫「當下做得到什麼」的表沒有通過勝率不劣檢定。兩條義務各自在第一輪結果之後才找到，並連同它們帶來的取消與狀態列，在新回合上重測；勝率因此回到不劣，共用這些條目的靜態文法也一起回來。480 個事前登記的即時《Counter-Strike 2》回合裡，編成的文法沒有發出不可能的指令，浪費的決策是 4.0% 對 22.9%，沒被浪費的決策平均早 2.1 秒；受指揮的隊伍勝率仍低於放著內建機器人。解析器幾乎沒從隊友語音裡讀出緊急程度，沉默的職業對局也挖不出移動指令。全程在消費級硬體上跑完。",
         "tags": ["LLM", "CS2", "Constrained decoding"]
       }
     ],
