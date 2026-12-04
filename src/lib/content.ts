@@ -147,6 +147,7 @@ export type LikedMusic = {
 export type ResearchWork = {
   title: string;
   status?: string;
+  venue?: string;
   description: string;
   href?: string;
   tags?: string[];

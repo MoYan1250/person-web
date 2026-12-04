@@ -15,6 +15,11 @@ export function ResearchCard({ item }: { item: ResearchWork }) {
             {item.status}
           </span>
         ) : null}
+        {item.venue ? (
+          <span className="text-muted-foreground text-xs font-medium">
+            {item.venue}
+          </span>
+        ) : null}
       </div>
       <p className="text-muted-foreground mt-2 text-sm leading-6 whitespace-pre-line">
         {item.description}

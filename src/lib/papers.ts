@@ -328,18 +328,22 @@ export function inferPaperVenue(paper: PaperRecord): PaperVenueTier {
   ) {
     return "workshop";
   }
-  if (/neurips|\bnips\b|icml|iclr|\bjmlr\b|journal of machine learning/.test(haystack)) {
+  if (
+    /neurips|\bnips\b|icml|iclr|\bjmlr\b|journal of machine learning|transactions on machine learning research/.test(
+      haystack,
+    )
+  ) {
     return "top";
   }
   if (
-    /aaai|aamas|www|siggraph|aistats|ijcai|artificial intelligence|computer graphics forum|autonomous agents and multi-agent/.test(
+    /aaai|aamas|www|siggraph|aistats|ijcai|emnlp|artificial intelligence|computer graphics forum|autonomous agents and multi-agent|transactions on neural networks/.test(
       haystack,
     )
   ) {
     return "flagship";
   }
   if (
-    /\bcog\b|\bcig\b|big data|\bwsc\b|ijcnn|applied sciences|chi play|human-computer interaction|i\/itsec|winter simulation/.test(
+    /\bcog\b|\bcig\b|\baiide\b|big data|\bwsc\b|ijcnn|applied sciences|chi play|human-computer interaction|i\/itsec|transactions on games|eumas/.test(
       haystack,
     )
   ) {

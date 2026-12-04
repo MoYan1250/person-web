@@ -233,8 +233,8 @@ function PaperTile({
       <p className="truncate font-mono text-[13px] font-semibold tracking-tight">
         {paper.short}
       </p>
-      <p className="text-primary mt-1 truncate font-mono text-[10px]">
-        {venueLabels[paper.venueTier]}
+      <p className="text-primary mt-1 line-clamp-2 font-mono text-[10px] leading-4">
+        {paper.venue || venueLabels[paper.venueTier]}
       </p>
       <p className="text-muted-foreground mt-1 truncate font-mono text-[10px]">
         {[paper.year, paper.authors].filter(Boolean).join(" · ")}
@@ -281,6 +281,9 @@ function PaperTile({
           className="max-w-sm whitespace-normal text-left leading-5"
         >
           <p className="font-medium">{paper.title}</p>
+          {paper.venue ? (
+            <p className="mt-1 text-[11px] leading-5 opacity-80">{paper.venue}</p>
+          ) : null}
           {paper.blurb ? (
             <p className="mt-1.5 text-[11px] leading-5 opacity-90">
               {paper.blurb}
