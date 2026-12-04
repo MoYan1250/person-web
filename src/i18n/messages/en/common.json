@@ -70,7 +70,7 @@
             },
             "friends": {
                 "title": "Friends",
-                "description": "Friends' linked sites."
+                "description": "Sites of the big shots."
             }
         }
     },
@@ -164,9 +164,10 @@
     "friendsPage": {
         "kicker": "07 / LINKS",
         "grid": "PERSONAL INDEX",
-        "description": "Friends' linked sites.",
+        "description": "Sites of the big shots.",
         "stat": "Links",
         "visit": "Visit",
+        "unavailable": "Temporarily unavailable",
         "search": "Search by name, URL, or note",
         "empty": "No matching friends"
     },

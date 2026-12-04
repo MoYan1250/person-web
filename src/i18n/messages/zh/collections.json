@@ -357,12 +357,6 @@
   "friends": {
     "items": [
       {
-        "name": "可樂剉冰 ColaShaveDice",
-        "url": "https://colashavedice.uk/",
-        "description": "網路相關的大神，一下研究 CA 證書，一下用通訊協議電我。",
-        "avatar": "/friends/colashavedice.png"
-      },
-      {
         "name": "Hawks",
         "url": "https://hawks.tw/",
         "description": "資安大佬，無須多言。",
@@ -371,8 +365,21 @@
       {
         "name": "Vessel",
         "url": "https://sleepomen.github.io/",
-        "description": "文組小廢物",
+        "description": "大電神",
         "avatar": "https://sleepomen.github.io/images/pochi.webp"
+      },
+      {
+        "name": "青呱Gua",
+        "url": "https://guatw.net/",
+        "description": "呱呱呱",
+        "avatar": "https://guatw.net/images/IMG_9209.png"
+      },
+      {
+        "name": "可樂剉冰 ColaShaveDice",
+        "url": "https://colashavedice.uk/",
+        "description": "網路相關的大神，一下研究 CA 證書，一下用通訊協議電我。",
+        "avatar": "/friends/colashavedice.png",
+        "unavailable": true
       }
     ]
   },

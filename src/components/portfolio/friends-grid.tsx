@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 
-import { Avatar, AvatarFallback } from "@/components/ui/avatar";
+import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { BlurFade } from "@/components/ui/blur-fade";
 import { PressAnchor } from "@/components/ui/pressable-links";
 import {
@@ -14,11 +14,13 @@ import {
 export function FriendsGrid({
   friends,
   visitLabel,
+  unavailableLabel,
   searchPlaceholder,
   emptyLabel,
 }: {
   friends: FriendItem[];
   visitLabel: string;
+  unavailableLabel: string;
   searchPlaceholder: string;
   emptyLabel: string;
 }) {
@@ -59,44 +61,60 @@ export function FriendsGrid({
         <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
           {visible.map((friend, index) => {
             const domain = friendDomain(friend);
+            const unavailable = friend.unavailable === true;
+            const card = (
+              <>
+                <div className="flex items-center gap-3">
+                  <Avatar className="size-12 border">
+                    {friend.avatar ? (
+                      <AvatarImage
+                        src={friend.avatar}
+                        alt=""
+                        className="object-cover"
+                      />
+                    ) : null}
+                    <AvatarFallback>{friendInitials(friend.name)}</AvatarFallback>
+                  </Avatar>
+                  <div className="min-w-0">
+                    <h2 className="truncate text-lg font-semibold tracking-tight">
+                      {friend.name}
+                    </h2>
+                    <p className="text-muted-foreground truncate font-mono text-[11px]">
+                      {domain}
+                    </p>
+                  </div>
+                </div>
+                <p className="text-muted-foreground mt-4 flex-1 text-sm leading-relaxed">
+                  {friend.description}
+                </p>
+                <p
+                  className={
+                    unavailable
+                      ? "text-muted-foreground mt-4 text-sm font-semibold"
+                      : "text-primary mt-4 text-sm font-semibold"
+                  }
+                >
+                  {unavailable ? unavailableLabel : visitLabel}
+                </p>
+              </>
+            );
             return (
               <li key={`${friend.name}-${friend.url}`}>
                 <BlurFade inView staggerIndex={index}>
-                  <PressAnchor
-                    href={friend.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="border-border glass-panel hover:border-primary/40 flex h-full flex-col rounded-xl border p-5 transition-colors"
-                  >
-                  <div className="flex items-center gap-3">
-                    <Avatar className="size-12 border">
-                      {friend.avatar ? (
-                        // External friend avatars are user-supplied URLs.
-                        // eslint-disable-next-line @next/next/no-img-element
-                        <img
-                          src={friend.avatar}
-                          alt=""
-                          className="size-full object-cover"
-                        />
-                      ) : null}
-                      <AvatarFallback>{friendInitials(friend.name)}</AvatarFallback>
-                    </Avatar>
-                    <div className="min-w-0">
-                      <h2 className="truncate text-lg font-semibold tracking-tight">
-                        {friend.name}
-                      </h2>
-                      <p className="text-muted-foreground truncate font-mono text-[11px]">
-                        {domain}
-                      </p>
+                  {unavailable ? (
+                    <div className="border-border glass-panel flex h-full flex-col rounded-xl border p-5">
+                      {card}
                     </div>
-                  </div>
-                  <p className="text-muted-foreground mt-4 flex-1 text-sm leading-relaxed">
-                    {friend.description}
-                  </p>
-                  <p className="text-primary mt-4 text-sm font-semibold">
-                    {visitLabel}
-                  </p>
-                  </PressAnchor>
+                  ) : (
+                    <PressAnchor
+                      href={friend.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="border-border glass-panel hover:border-primary/40 flex h-full flex-col rounded-xl border p-5 transition-colors"
+                    >
+                      {card}
+                    </PressAnchor>
+                  )}
                 </BlurFade>
               </li>
             );

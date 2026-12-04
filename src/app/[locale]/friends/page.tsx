@@ -50,6 +50,7 @@ export default async function FriendsPage(props: {
         <FriendsGrid
         friends={friends}
         visitLabel={t("friendsPage.visit")}
+        unavailableLabel={t("friendsPage.unavailable")}
         searchPlaceholder={t("friendsPage.search")}
         emptyLabel={t("friendsPage.empty")}
       />

@@ -107,6 +107,7 @@ export type FriendItem = {
   description: string;
   avatar?: string;
   domain?: string;
+  unavailable?: boolean;
 };
 
 export function friendDomain(item: FriendItem): string {

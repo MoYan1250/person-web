@@ -70,7 +70,7 @@
             },
             "friends": {
                 "title": "友站",
-                "description": "好友的聯動網站。"
+                "description": "大佬們的網站。"
             }
         }
     },
@@ -164,9 +164,10 @@
     "friendsPage": {
         "kicker": "07 / LINKS",
         "grid": "PERSONAL INDEX",
-        "description": "好友的聯動網站。",
+        "description": "大佬們的網站。",
         "stat": "Links",
         "visit": "訪問",
+        "unavailable": "暫時無法使用",
         "search": "搜尋名字、網址或介紹",
         "empty": "未找到匹配的友站"
     },
